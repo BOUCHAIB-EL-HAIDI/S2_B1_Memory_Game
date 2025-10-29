@@ -24,8 +24,8 @@ body {
 
 /* this is for styling the cards container  */
 .cards {
-  width: 300px;
-  height: 403px;
+  width: 500px;
+  height: 605px;
   background-image: url(/assets/backgr.png);
   background-position: center;
   background-repeat: no-repeat;
@@ -42,8 +42,8 @@ body {
 /* this is for styling the card  */
 .card {
   position: relative;
-  width: 92px;
-  height: 92px;
+  width: 157px;
+  height: 143px;
   border-radius: 10px;
   cursor: pointer;
   overflow: hidden;
