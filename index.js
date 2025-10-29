@@ -48,4 +48,22 @@ function generateCards() {
 }
 
 
+function addCardListeners() {
+  const cards = document.querySelectorAll('.card');
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      if (lockBoard) return;
+      if (card.classList.contains('flipped')) return;
+
+      card.classList.add('flipped');
+      flippedCards.push(card);
+
+      if (flippedCards.length === 2) {
+        checkMatch();
+      }
+    });
+  });
+}
+
 generateCards();
