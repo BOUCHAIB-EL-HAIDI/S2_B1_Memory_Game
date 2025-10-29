@@ -66,4 +66,40 @@ function addCardListeners() {
   });
 }
 
+  function checkMatch(){
+
+   const [card1, card2] = flippedCards ;
+
+   const icon1 = card1.querySelector('i').className;
+   const icon2 = card2.querySelector('i').className ;
+
+   if(icon1 === icon2){
+
+    flippedCards = [];
+
+   }else {
+     
+    lockBoard = true ;
+    setTimeout(()=>
+    {
+        card1.classList.remove('flipped');
+        card2.classList.remove('flipped');
+
+        flippedCards = [];
+
+        lockBoard = false;
+
+    }, 900);
+
+
+   }
+
+
+
+  }
+
+
+
+
+
 generateCards();
