@@ -21,6 +21,8 @@ const cardsContainer = document.querySelector('.cards');
 let flippedCards = [];
 let lockBoard = false;
 
+const victoryEl = document.getElementById('victory');
+
 
 function generateCards() {
   cardsContainer.innerHTML = '';
@@ -64,6 +66,7 @@ function addCardListeners() {
       flippedCards.push(card);
 
       if (flippedCards.length === 2) {
+          
         checkMatch();
       }
     });
@@ -98,7 +101,7 @@ function addCardListeners() {
 
    }
 
-
+   checkGameEnd();
 
   }
 
@@ -107,3 +110,14 @@ function addCardListeners() {
 
 
 generateCards();
+
+
+function checkGameEnd() {
+   const allFlipped = document.querySelectorAll('.card.flipped').length === gameCards.length;
+  if (allFlipped) {
+    victoryEl.classList.remove('hidden');
+    setTimeout(() => {
+      victoryEl.classList.add('hidden');
+    }, 3000); 
+  }
+}

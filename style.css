@@ -84,6 +84,23 @@ body {
 }
 
 
+.hidden {
+  display: none;
+}
+
+#victory {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: blueviolet;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px black;
+  z-index: 100;
+}
 
 
 
