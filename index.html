@@ -1,19 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="index.js" defer></script>
-    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
 </head>
 <body>
-<div class="container">
-  <div class="cards"></div>
-  
-</div>
+  <div class="container">
+
+     <!--THIS IS FOR WRONG TRIES-->
+    <div class="scoreboard">
+      Attempts : <span id="attempts">0</span>
+    </div>
 
     
+    <div class="cards">
+      <!--THIS WHERE THE CARD SHOULD BE GENERATED-->
+    </div>
+
+     <!--THIS IS FOR VICTORY MESSAGE-->
+    <div id="victory" class="hidden">
+      🎉 Bravo ! Tu as gagné ! 🎉
+    </div>
+
+  </div>
 </body>
 </html>

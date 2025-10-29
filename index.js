@@ -1,15 +1,15 @@
 const cardIcons = [
-  { name: 'instagram', iconClass: 'fi fi-brands-instagram' },
-  { name: 'facebook', iconClass: 'fi fi-brands-facebook' },
-  { name: 'telegram', iconClass: 'fi fi-brands-telegram' },
-  { name: 'linkedin', iconClass: 'fi fi-brands-linkedin' },
-  { name: 'twitter', iconClass: 'fi fi-brands-twitter' },
-  { name: 'youtube', iconClass: 'fi fi-brands-youtube' }
+  { name: 'apple', imageSrc: 'apple.png' },
+  { name: 'carrot', imageSrc: 'carrot.png' },
+  { name: 'duck', imageSrc: 'duck.png' },
+  { name: 'flower', imageSrc: 'flower.png' },
+  { name: 'star', imageSrc: 'star.png' },
+  { name: 'tree', imageSrc: 'tree.png' }
 ];
 
-let gameCards = [...cardIcons, ...cardIcons]; // duplicate for pairs
+let gameCards = [...cardIcons, ...cardIcons]; 
 
-// Shuffle cards
+
 function shuffleCards() {
   gameCards.sort(() => Math.random() - 0.5);
 }
@@ -21,7 +21,7 @@ const cardsContainer = document.querySelector('.cards');
 let flippedCards = [];
 let lockBoard = false;
 
-// Generate cards
+
 function generateCards() {
   cardsContainer.innerHTML = '';
 
@@ -35,12 +35,16 @@ function generateCards() {
     const back = document.createElement('div');
     back.classList.add('back');
 
-    const icon = document.createElement('i');
-    icon.className = card.iconClass;
+    const image = document.createElement('img');
+    image.src = card.imageSrc;
+    image.alt = card.name ;
+    image.classList.add('icon-image');
 
-    back.appendChild(icon);
+    back.appendChild(image);
     cardElement.appendChild(front);
     cardElement.appendChild(back);
+
+    cardElement.dataset.name = card.name ;
     cardsContainer.appendChild(cardElement);
   });
 
@@ -70,8 +74,8 @@ function addCardListeners() {
 
    const [card1, card2] = flippedCards ;
 
-   const icon1 = card1.querySelector('i').className;
-   const icon2 = card2.querySelector('i').className ;
+   const icon1 = card1.dataset.name;
+   const icon2 = card2.dataset.name ;
 
    if(icon1 === icon2){
 
