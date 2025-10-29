@@ -3,12 +3,12 @@
 
 // this for storing my images //
 const cardIcons = [
-  { name: 'apple', imageSrc: 'apple.png' },
-  { name: 'carrot', imageSrc: 'carrot.png' },
-  { name: 'duck', imageSrc: 'duck.png' },
-  { name: 'flower', imageSrc: 'flower.png' },
-  { name: 'star', imageSrc: 'star.png' },
-  { name: 'tree', imageSrc: 'tree.png' }
+  { name: 'apple', imageSrc: 'assets/apple.png' },
+  { name: 'carrot', imageSrc: 'assets/carrot.png' },
+  { name: 'duck', imageSrc: 'assets/duck.png' },
+  { name: 'flower', imageSrc: 'assets/flower.png' },
+  { name: 'star', imageSrc: 'assets/star.png' },
+  { name: 'tree', imageSrc: 'assets/tree.png' }
 ];
 
 // this for duplicating my images //
