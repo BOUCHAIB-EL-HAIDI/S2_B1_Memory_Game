@@ -7,6 +7,9 @@ body {
   padding: 0;
 }
 
+
+
+/* this is like the body a big container */
 .container {
   height: 100vh;
   width: 100%;
@@ -18,6 +21,8 @@ body {
  
 }
 
+
+/* this is for styling the cards container  */
 .cards {
   width: 300px;
   height: 403px;
@@ -34,6 +39,7 @@ body {
 }
 
 
+/* this is for styling the card  */
 .card {
   position: relative;
   width: 92px;
@@ -44,6 +50,8 @@ body {
 }
 
 
+
+/* this is for styling the front image  */
 .front {
   position: absolute;
   top: 0;
@@ -59,6 +67,8 @@ body {
 }
 
 
+
+/* this for when i click a card the front image fade away */
 .card.flipped .front {
   opacity: 0;
 }
@@ -84,6 +94,11 @@ body {
 }
 
 
+
+
+
+
+/* this is for victory message his initial state is hidden*/
 .hidden {
   display: none;
 }

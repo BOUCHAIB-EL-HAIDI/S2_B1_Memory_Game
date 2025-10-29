@@ -1,3 +1,7 @@
+
+
+
+// this for storing my images //
 const cardIcons = [
   { name: 'apple', imageSrc: 'apple.png' },
   { name: 'carrot', imageSrc: 'carrot.png' },
@@ -7,9 +11,14 @@ const cardIcons = [
   { name: 'tree', imageSrc: 'tree.png' }
 ];
 
+// this for duplicating my images //
+
 let gameCards = [...cardIcons, ...cardIcons]; 
 
 
+
+
+// this for for sorting my images randomly  //
 function shuffleCards() {
   gameCards.sort(() => Math.random() - 0.5);
 }
@@ -23,6 +32,9 @@ let lockBoard = false;
 
 const victoryEl = document.getElementById('victory');
 
+
+
+// this for generating my cards //
 
 function generateCards() {
   cardsContainer.innerHTML = '';
@@ -54,6 +66,9 @@ function generateCards() {
 }
 
 
+
+
+// this for adding event listener on every card //
 function addCardListeners() {
   const cards = document.querySelectorAll('.card');
 
@@ -73,6 +88,9 @@ function addCardListeners() {
   });
 }
 
+
+
+// this for checking if my cards are identical or not //
   function checkMatch(){
 
    const [card1, card2] = flippedCards ;
@@ -112,6 +130,10 @@ function addCardListeners() {
 generateCards();
 
 
+
+
+
+// this for victory message at the end of my game  //
 function checkGameEnd() {
    const allFlipped = document.querySelectorAll('.card.flipped').length === gameCards.length;
   if (allFlipped) {
